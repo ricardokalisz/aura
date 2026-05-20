@@ -1,0 +1,244 @@
+{
+  "signos": {
+    "aries": {
+      "nome": "Áries",
+      "data_inicio": "03-21",
+      "data_fim": "04-19",
+      "elemento": "Fogo",
+      "qualidade": "Cardeal",
+      "regente": "Marte",
+      "simbolo": "♈",
+      "descricao_curta": "Áries é o pioneiro do zodíaco, aquele que abre caminhos onde ninguém ousou ir antes. Se você nasceu sob este signo, carrega a chama da coragem, da iniciativa e da paixão de viver intensamente cada momento. Você não foi feito para seguir, foi feito para LIDERAR.\n\nSua energia é magnética, irresistível, contagiante. As pessoas se sentem atraídas pela sua autenticidade, pela forma como você encara os desafios de frente, sem medo de errar. Mas aqui está o segredo que poucos conhecem: por trás dessa armadura de guerreiro, existe uma vulnerabilidade profunda que você esconde do mundo.\n\nSeu Mapa Astral completo vai revelar como usar sua força impulsiva a seu favor, quando recuar estrategicamente, e qual é a missão de vida que sua alma veio cumprir nesta encarnação. Há muito mais em você do que aparenta... e está na hora de descobrir.",
+      "caracteristicas_principais": [
+        "Corajoso e pioneiro",
+        "Energia intensa e impulsiva",
+        "Líder natural",
+        "Direto e autêntico",
+        "Competitivo e determinado"
+      ],
+      "frase_gancho": "💥 Descubra no seu Mapa Completo: qual é o seu verdadeiro propósito de vida, como dominar sua energia de fogo sem se queimar, e qual caminho único você veio trilhar neste mundo.",
+      "cor_primaria": "#E74C3C",
+      "cor_secundaria": "#C0392B"
+    },
+    "touro": {
+      "nome": "Touro",
+      "data_inicio": "04-20",
+      "data_fim": "05-20",
+      "elemento": "Terra",
+      "qualidade": "Fixo",
+      "regente": "Vênus",
+      "simbolo": "♉",
+      "descricao_curta": "Touro é o guardião da estabilidade, aquele que transforma sonhos em realidade através da persistência e do trabalho consistente. Você é o alicerce sobre o qual impérios são construídos. Sua força não está na rapidez, mas na firmeza inabalável.\n\nGovernado por Vênus, você possui uma conexão profunda com a beleza, o prazer e as coisas boas da vida. Mas poucos sabem que por trás dessa busca pelo conforto material, existe uma alma profundamente sensível e artística que precisa se expressar. Você não é materialista — você é um construtor de legados.\n\nO que o mundo vê é apenas a superfície. Seu Mapa Astral completo vai revelar os talentos ocultos que você ainda não explorou, as armadilhas da teimosia que podem estar te impedindo de evoluir, e o caminho sagrado para você manifestar abundância verdadeira (que vai muito além do dinheiro).",
+      "caracteristicas_principais": [
+        "Persistente e confiável",
+        "Conexão com o mundo físico e sensorial",
+        "Aprecia beleza e conforto",
+        "Leal e protetor",
+        "Determinado até o fim"
+      ],
+      "frase_gancho": "🌿 No Mapa Completo você descobre: como desbloquear sua prosperidade espiritual e material, qual dom artístico está adormecido em você, e como equilibrar segurança com liberdade.",
+      "cor_primaria": "#27AE60",
+      "cor_secundaria": "#229954"
+    },
+    "gemeos": {
+      "nome": "Gêmeos",
+      "data_inicio": "05-21",
+      "data_fim": "06-20",
+      "elemento": "Ar",
+      "qualidade": "Mutável",
+      "regente": "Mercúrio",
+      "simbolo": "♊",
+      "descricao_curta": "Gêmeos é o comunicador eterno, aquele que conecta mundos, ideias e pessoas através das palavras. Sua mente é um universo em expansão constante, sempre curiosa, sempre buscando a próxima descoberta. Você não vive apenas uma vida — vive várias ao mesmo tempo.\n\nGovernado por Mercúrio, você tem o dom raro de traduzir o complexo em simples, de fazer pontes entre o abstrato e o prático. Mas aqui está a verdade que poucos entendem: essa dualidade constante não é uma fraqueza, é sua maior força. Você foi feito para ser multifacetado.\n\nSeu Mapa Astral completo vai te mostrar como canalizar essa energia mental que às vezes parece dispersa, qual é o seu estilo único de comunicação que pode te levar ao sucesso, e como transformar sua curiosidade infinita em sabedoria profunda. A chave está em entender que você não precisa escolher apenas um caminho — você pode trilhar vários.",
+      "caracteristicas_principais": [
+        "Comunicativo e versátil",
+        "Mente rápida e curiosa",
+        "Adaptável a qualquer ambiente",
+        "Social e charmoso",
+        "Múltiplos talentos"
+      ],
+      "frase_gancho": "🦋 Descubra no Mapa Completo: como unificar suas múltiplas personalidades em um propósito claro, qual carreira aproveita sua genialidade mental, e como encontrar paz no meio do caos.",
+      "cor_primaria": "#F39C12",
+      "cor_secundaria": "#E67E22"
+    },
+    "cancer": {
+      "nome": "Câncer",
+      "data_inicio": "06-21",
+      "data_fim": "07-22",
+      "elemento": "Água",
+      "qualidade": "Cardeal",
+      "regente": "Lua",
+      "simbolo": "♋",
+      "descricao_curta": "Câncer é o guardião das emoções, aquele que sente o mundo de uma forma que poucos conseguem compreender. Governado pela Lua, você carrega dentro de si a sabedoria ancestral dos ciclos, das marés internas, da transformação silenciosa que acontece nas profundezas da alma.\n\nVocê não é apenas sensível — você é INTUITIVO de uma forma que beira o sobrenatural. Sente as energias dos ambientes, lê as emoções das pessoas sem que elas digam uma palavra, e possui uma capacidade de cuidar que é um verdadeiro dom espiritual. Mas essa carapaça protetora que você construiu ao redor do seu coração... ela te protege ou te aprisiona?\n\nSeu Mapa Astral completo vai revelar como transformar sua sensibilidade em poder, como estabelecer limites saudáveis sem perder sua empatia natural, e qual é o legado emocional que você veio curar nesta vida. Há uma missão profunda esperando por você.",
+      "caracteristicas_principais": [
+        "Intuitivo e empático",
+        "Protetor e maternal/paternal",
+        "Profundamente emocional",
+        "Conectado com o lar e família",
+        "Memória afetiva aguçada"
+      ],
+      "frase_gancho": "🌙 No Mapa Completo você descobre: qual ferida emocional você veio curar, como usar sua intuição como superpoder, e qual é o seu verdadeiro lar espiritual.",
+      "cor_primaria": "#3498DB",
+      "cor_secundaria": "#2980B9"
+    },
+    "leao": {
+      "nome": "Leão",
+      "data_inicio": "07-23",
+      "data_fim": "08-22",
+      "elemento": "Fogo",
+      "qualidade": "Fixo",
+      "regente": "Sol",
+      "simbolo": "♌",
+      "descricao_curta": "Leão é o rei do zodíaco, aquele que nasceu para brilhar, inspirar e elevar os que estão ao seu redor. Governado pelo Sol, você carrega dentro de si a chama da grandeza, da generosidade e do poder criativo que pode transformar o mundo. Você não foi feito para viver nas sombras.\n\nMas aqui está o segredo que poucos leoninos descobrem: seu brilho verdadeiro não vem da validação externa, vem da confiança profunda em quem você realmente é. Quando você se conecta com essa luz interior, torna-se imparável. Você não busca apenas sucesso — você busca SIGNIFICADO.\n\nSeu Mapa Astral completo vai te mostrar como liderar sem arrogância, como expressar sua criatividade autêntica sem medo de julgamentos, e qual é o palco que o universo preparou para você brilhar. Sua hora chegou, mas você precisa saber exatamente qual papel veio representar.",
+      "caracteristicas_principais": [
+        "Generoso e de coração grande",
+        "Criativo e dramático",
+        "Confiante e carismático",
+        "Leal e protetor",
+        "Busca reconhecimento genuíno"
+      ],
+      "frase_gancho": "👑 Descubra no Mapa Completo: qual é o seu dom criativo único que pode mudar vidas, como equilibrar ego e humildade, e qual legado você foi destinado a deixar.",
+      "cor_primaria": "#F1C40F",
+      "cor_secundaria": "#F39C12"
+    },
+    "virgem": {
+      "nome": "Virgem",
+      "data_inicio": "08-23",
+      "data_fim": "09-22",
+      "elemento": "Terra",
+      "qualidade": "Mutável",
+      "regente": "Mercúrio",
+      "simbolo": "♍",
+      "descricao_curta": "Virgem é o curador silencioso, aquele que vê o que precisa ser melhorado e trabalha incansavelmente para aperfeiçoar o mundo ao seu redor. Governado por Mercúrio, você possui uma mente analítica afiada e uma capacidade única de transformar caos em ordem, imperfeição em excelência.\n\nMas aqui está a verdade que poucos virginianos compreendem: sua busca pela perfeição não é uma maldição, é um chamado espiritual. Você veio para servir, mas não de forma submissa — você veio para elevar o padrão de tudo que toca. Seu trabalho é sagrado, mesmo quando parece simples.\n\nSeu Mapa Astral completo vai revelar como libertar-se da autocrítica destrutiva, como usar seu perfeccionismo como ferramenta de transformação (e não de autossabotagem), e qual é o tipo específico de cura que suas mãos e sua mente podem oferecer ao mundo. Você é mais poderoso do que imagina.",
+      "caracteristicas_principais": [
+        "Analítico e detalhista",
+        "Prático e eficiente",
+        "Perfeccionista construtivo",
+        "Prestativo e dedicado",
+        "Mente organizadora"
+      ],
+      "frase_gancho": "🌾 No Mapa Completo você descobre: como libertar-se da ansiedade mental, qual é o seu dom de cura específico, e como transformar autocrítica em autocompaixão.",
+      "cor_primaria": "#8E44AD",
+      "cor_secundaria": "#9B59B6"
+    },
+    "libra": {
+      "nome": "Libra",
+      "data_inicio": "09-23",
+      "data_fim": "10-22",
+      "elemento": "Ar",
+      "qualidade": "Cardeal",
+      "regente": "Vênus",
+      "simbolo": "♎",
+      "descricao_curta": "Libra é o diplomata cósmico, aquele que busca harmonia, beleza e justiça em todas as áreas da vida. Governado por Vênus, você possui um senso estético refinado e uma capacidade rara de ver todos os lados de uma questão, de criar pontes onde outros veem abismos.\n\nMas existe um conflito interno que poucos libranos revelam: na busca constante por equilibrar as necessidades dos outros, você frequentemente esquece das suas próprias. A balança que você carrega não é apenas símbolo de justiça externa — é um lembrete de que o primeiro equilíbrio deve ser interno.\n\nSeu Mapa Astral completo vai te mostrar como dizer não sem culpa, como usar seu dom diplomático para criar impacto real no mundo, e qual tipo de relacionamento (amoroso, profissional, espiritual) você realmente precisa para florescer. Está na hora de incluir você mesmo na equação.",
+      "caracteristicas_principais": [
+        "Diplomático e justo",
+        "Aprecia beleza e harmonia",
+        "Sociável e charmoso",
+        "Busca equilíbrio constante",
+        "Parceiro dedicado"
+      ],
+      "frase_gancho": "⚖️ Descubra no Mapa Completo: como estabelecer limites sem perder a paz, qual é o seu papel nas relações (românticas e profissionais), e como equilibrar dar e receber.",
+      "cor_primaria": "#E91E63",
+      "cor_secundaria": "#C2185B"
+    },
+    "escorpiao": {
+      "nome": "Escorpião",
+      "data_inicio": "10-23",
+      "data_fim": "11-21",
+      "elemento": "Água",
+      "qualidade": "Fixo",
+      "regente": "Plutão e Marte",
+      "simbolo": "♏",
+      "descricao_curta": "Escorpião é o alquimista das profundezas, aquele que não teme mergulhar nas sombras para encontrar a verdade absoluta. Governado por Plutão e Marte, você possui uma intensidade emocional que pode tanto destruir quanto regenerar. Você não vive pela superfície — você vive pela ESSÊNCIA.\n\nSua capacidade de transformação é inigualável. Você já morreu e renasceu várias vezes nesta vida, e cada vez emergiu mais forte, mais sábio, mais poderoso. Mas essa intensidade que te define também te isola. Você sabe guardar segredos como ninguém, mas quem realmente te conhece por dentro?\n\nSeu Mapa Astral completo vai revelar como usar seu poder de transformação sem autodestruição, qual trauma profundo você veio transmutar nesta vida, e como sua sexualidade, espiritualidade e poder pessoal estão interligados de formas que você ainda não descobriu. Você é um fênix — é hora de voar.",
+      "caracteristicas_principais": [
+        "Intenso e apaixonado",
+        "Investigativo e profundo",
+        "Transformador nato",
+        "Leal até a morte",
+        "Poder pessoal magnético"
+      ],
+      "frase_gancho": "🦂 No Mapa Completo você descobre: qual ferida você está aqui para curar, como acessar seu poder sexual e espiritual, e qual transformação te aguarda nesta encarnação.",
+      "cor_primaria": "#8B0000",
+      "cor_secundaria": "#A52A2A"
+    },
+    "sagitario": {
+      "nome": "Sagitário",
+      "data_inicio": "11-22",
+      "data_fim": "12-21",
+      "elemento": "Fogo",
+      "qualidade": "Mutável",
+      "regente": "Júpiter",
+      "simbolo": "♐",
+      "descricao_curta": "Sagitário é o eterno buscador, aquele que nasceu para explorar não apenas o mundo físico, mas os horizontes infinitos da mente e do espírito. Governado por Júpiter, o planeta da expansão e da abundância, você carrega uma fé inabalável no sentido maior da vida.\n\nVocê é o filósofo, o aventureiro, o mestre. Sua alma precisa de liberdade como precisa de ar para respirar. Mas existe um paradoxo que poucos sagitarianos compreendem: na busca constante pelo 'algo mais', você às vezes perde a capacidade de estar presente no aqui e agora. A jornada é importante, mas onde você está indo?\n\nSeu Mapa Astral completo vai te mostrar qual é a verdade filosófica que você veio ensinar ao mundo, como equilibrar liberdade e compromisso, e qual destino grandioso o universo preparou para você. Você nasceu para algo maior — e está na hora de descobrir o quê.",
+      "caracteristicas_principais": [
+        "Otimista e aventureiro",
+        "Filosófico e buscador de verdades",
+        "Livre e independente",
+        "Honesto ao extremo",
+        "Expansivo e generoso"
+      ],
+      "frase_gancho": "🏹 Descubra no Mapa Completo: qual é a sua missão filosófica ou espiritual, como transformar inquietação em propósito, e onde está seu destino de abundância.",
+      "cor_primaria": "#9B59B6",
+      "cor_secundaria": "#8E44AD"
+    },
+    "capricornio": {
+      "nome": "Capricórnio",
+      "data_inicio": "12-22",
+      "data_fim": "01-19",
+      "elemento": "Terra",
+      "qualidade": "Cardeal",
+      "regente": "Saturno",
+      "simbolo": "♑",
+      "descricao_curta": "Capricórnio é o mestre construtor, aquele que entende que tudo de valor leva tempo, disciplina e dedicação para ser construído. Governado por Saturno, o planeta do tempo e da maturidade, você carrega uma sabedoria antiga, como se já soubesse instintivamente as leis que regem o sucesso duradouro.\n\nVocê não busca vitórias rápidas — você constrói impérios que atravessam gerações. Sua ambição não é vaidade, é propósito. Mas aqui está o que poucos capricornianos admitem: por trás dessa fachada de seriedade e controle, existe um coração profundamente sensível que teme a vulnerabilidade.\n\nSeu Mapa Astral completo vai revelar como equilibrar trabalho e prazer, como transformar a pressão de Saturno em realização (ao invés de peso), e qual legado duradouro você está destinado a deixar. Você não veio apenas para subir ao topo — você veio para redefinir o que 'topo' significa.",
+      "caracteristicas_principais": [
+        "Ambicioso e disciplinado",
+        "Responsável e maduro",
+        "Construtor de legados",
+        "Estrategista nato",
+        "Resistência inabalável"
+      ],
+      "frase_gancho": "🏔️ No Mapa Completo você descobre: qual é o seu legado kármico, como superar o peso das responsabilidades, e qual tipo de sucesso realmente te satisfará.",
+      "cor_primaria": "#34495E",
+      "cor_secundaria": "#2C3E50"
+    },
+    "aquario": {
+      "nome": "Aquário",
+      "data_inicio": "01-20",
+      "data_fim": "02-18",
+      "elemento": "Ar",
+      "qualidade": "Fixo",
+      "regente": "Urano e Saturno",
+      "simbolo": "♒",
+      "descricao_curta": "Aquário é o visionário rebelde, aquele que vê o futuro antes que ele chegue e trabalha incansavelmente para criar um mundo melhor para todos. Governado por Urano, o planeta das revoluções e da originalidade, você não se encaixa em caixas — você as destrói para libertar quem está dentro delas.\n\nVocê não pensa como os outros, e isso te torna ao mesmo tempo fascinante e incompreendido. Sua mente opera em frequências que a maioria das pessoas sequer consegue sintonizar. Mas aqui está a contradição aquariana: você luta pela humanidade, mas às vezes tem dificuldade com as conexões humanas individuais.\n\nSeu Mapa Astral completo vai te mostrar como usar sua genialidade única sem se sentir alienado, qual revolução específica você veio trazer para este mundo, e como equilibrar sua necessidade de liberdade com a necessidade humana de pertencimento. Você é o futuro — mas precisa entender qual.",
+      "caracteristicas_principais": [
+        "Original e inovador",
+        "Humanitário e idealista",
+        "Independente ao extremo",
+        "Mente futurista",
+        "Autêntico e único"
+      ],
+      "frase_gancho": "⚡ Descubra no Mapa Completo: qual revolução você veio iniciar, como usar sua estranheza como superpoder, e como conectar mente brilhante com coração aberto.",
+      "cor_primaria": "#3498DB",
+      "cor_secundaria": "#2980B9"
+    },
+    "peixes": {
+      "nome": "Peixes",
+      "data_inicio": "02-19",
+      "data_fim": "03-20",
+      "elemento": "Água",
+      "qualidade": "Mutável",
+      "regente": "Netuno e Júpiter",
+      "simbolo": "♓",
+      "descricao_curta": "Peixes é o místico do zodíaco, aquele que vive com um pé no mundo material e outro no espiritual. Governado por Netuno, o planeta dos sonhos, da intuição e da transcendência, você possui uma conexão com o divino que é ao mesmo tempo um dom e um desafio.\n\nVocê sente tudo — as emoções das pessoas, as energias dos ambientes, as vibrações sutis que outros sequer percebem. Você é um canal, um curador, um artista da alma. Mas essa sensibilidade profunda pode te fazer querer escapar da dureza do mundo através de fantasias, vícios ou autossabotagem.\n\nSeu Mapa Astral completo vai revelar como ancorar sua espiritualidade no mundo real, como proteger sua energia empática sem se isolar, e qual dom mediúnico ou artístico você veio desenvolver nesta encarnação. Você não é fraco — você é profundamente PODEROSO. É hora de perceber isso.",
+      "caracteristicas_principais": [
+        "Intuitivo e místico",
+        "Compassivo ao extremo",
+        "Criativo e sonhador",
+        "Empático natural",
+        "Conectado ao divino"
+      ],
+      "frase_gancho": "🐟 No Mapa Completo você descobre: qual é o seu dom espiritual específico, como manifestar sonhos em realidade, e como proteger sua energia sensível.",
+      "cor_primaria": "#1ABC9C",
+      "cor_secundaria": "#16A085"
+    }
+  }
+}
